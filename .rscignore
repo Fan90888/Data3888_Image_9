@@ -1,0 +1,11 @@
+results/dataset.h5
+.venv
+__pycache__
+*.pyc
+.RData
+.Rhistory
+.DS_Store
+www/.DS_Store
+www/uploaded_cases/cases.csv
+www/uploaded_cases/*.png
+www/uploaded_cases/explanations

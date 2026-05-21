@@ -1,0 +1,13 @@
+scenario,scenario_type,class_id,class,count,percentage,total
+Balanced,balanced,0,Non-Cancerous,2800,33.33,8400
+Balanced,balanced,1,DCIS,2800,33.33,8400
+Balanced,balanced,2,Invasive,2800,33.33,8400
+NonCancerous_2x,imbalanced,0,Non-Cancerous,4200,50.00,8400
+NonCancerous_2x,imbalanced,1,DCIS,2100,25.00,8400
+NonCancerous_2x,imbalanced,2,Invasive,2100,25.00,8400
+NonCancerous_4x,imbalanced,0,Non-Cancerous,5600,66.67,8400
+NonCancerous_4x,imbalanced,1,DCIS,1400,16.67,8400
+NonCancerous_4x,imbalanced,2,Invasive,1400,16.67,8400
+NonCancerous_8x,imbalanced,0,Non-Cancerous,6720,80.00,8400
+NonCancerous_8x,imbalanced,1,DCIS,840,10.00,8400
+NonCancerous_8x,imbalanced,2,Invasive,840,10.00,8400

@@ -1,0 +1,11 @@
+.DS_Store
+.RData
+.Rhistory
+.venv
+api/.venv
+api/generated
+api/__pycache__
+rsconnect
+www/uploaded_cases
+**/__pycache__
+**/*.pyc
